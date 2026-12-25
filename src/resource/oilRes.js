@@ -1,26 +1,26 @@
 var oils = [
   {
     "name": "北京",
-    "value": 8.58,
+    "value": 8.35,
     "children": [
       {
         "name": "92h",
-        "value": 8.02,
+        "value": 7.8,
         "path": "北京/92h"
       },
       {
         "name": "95h",
-        "value": 8.54,
+        "value": 8.3,
         "path": "北京/95h"
       },
       {
         "name": "98h",
-        "value": 10.04,
+        "value": 9.8,
         "path": "北京/98h"
       },
       {
         "name": "0h",
-        "value": 7.74,
+        "value": 7.5,
         "path": "北京/0h"
       }
     ],
@@ -28,26 +28,26 @@ var oils = [
   },
   {
     "name": "天津",
-    "value": 8.53,
+    "value": 8.3,
     "children": [
       {
         "name": "92h",
-        "value": 8.01,
+        "value": 7.79,
         "path": "天津/92h"
       },
       {
         "name": "95h",
-        "value": 8.46,
+        "value": 8.23,
         "path": "天津/95h"
       },
       {
         "name": "98h",
-        "value": 9.96,
+        "value": 9.73,
         "path": "天津/98h"
       },
       {
         "name": "0h",
-        "value": 7.69,
+        "value": 7.46,
         "path": "天津/0h"
       }
     ],
@@ -55,26 +55,26 @@ var oils = [
   },
   {
     "name": "上海",
-    "value": 8.66,
+    "value": 8.43,
     "children": [
       {
         "name": "92h",
-        "value": 7.98,
+        "value": 7.76,
         "path": "上海/92h"
       },
       {
         "name": "95h",
-        "value": 8.49,
+        "value": 8.26,
         "path": "上海/95h"
       },
       {
         "name": "98h",
-        "value": 10.49,
+        "value": 10.26,
         "path": "上海/98h"
       },
       {
         "name": "0h",
-        "value": 7.67,
+        "value": 7.44,
         "path": "上海/0h"
       }
     ],
@@ -82,26 +82,26 @@ var oils = [
   },
   {
     "name": "重庆",
-    "value": 8.67,
+    "value": 8.43,
     "children": [
       {
         "name": "92h",
-        "value": 8.08,
+        "value": 7.86,
         "path": "重庆/92h"
       },
       {
         "name": "95h",
-        "value": 8.53,
+        "value": 8.3,
         "path": "重庆/95h"
       },
       {
         "name": "98h",
-        "value": 10.31,
+        "value": 10.03,
         "path": "重庆/98h"
       },
       {
         "name": "0h",
-        "value": 7.75,
+        "value": 7.52,
         "path": "重庆/0h"
       }
     ],
@@ -109,26 +109,26 @@ var oils = [
   },
   {
     "name": "河北",
-    "value": 8.36,
+    "value": 8.13,
     "children": [
       {
         "name": "92h",
-        "value": 8.01,
+        "value": 7.79,
         "path": "河北/92h"
       },
       {
         "name": "95h",
-        "value": 8.46,
+        "value": 8.23,
         "path": "河北/95h"
       },
       {
         "name": "98h",
-        "value": 9.28,
+        "value": 9.05,
         "path": "河北/98h"
       },
       {
         "name": "0h",
-        "value": 7.69,
+        "value": 7.46,
         "path": "河北/0h"
       }
     ],
@@ -136,26 +136,26 @@ var oils = [
   },
   {
     "name": "山西",
-    "value": 8.52,
+    "value": 8.29,
     "children": [
       {
         "name": "92h",
-        "value": 7.96,
+        "value": 7.74,
         "path": "山西/92h"
       },
       {
         "name": "95h",
-        "value": 8.6,
+        "value": 8.36,
         "path": "山西/95h"
       },
       {
         "name": "98h",
-        "value": 9.78,
+        "value": 9.54,
         "path": "山西/98h"
       },
       {
         "name": "0h",
-        "value": 7.76,
+        "value": 7.52,
         "path": "山西/0h"
       }
     ],
@@ -163,26 +163,26 @@ var oils = [
   },
   {
     "name": "辽宁",
-    "value": 8.44,
+    "value": 8.2,
     "children": [
       {
         "name": "92h",
-        "value": 8.08,
+        "value": 7.86,
         "path": "辽宁/92h"
       },
       {
         "name": "95h",
-        "value": 8.64,
+        "value": 8.4,
         "path": "辽宁/95h"
       },
       {
         "name": "98h",
-        "value": 9.47,
+        "value": 9.2,
         "path": "辽宁/98h"
       },
       {
         "name": "0h",
-        "value": 7.58,
+        "value": 7.35,
         "path": "辽宁/0h"
       }
     ],
@@ -190,26 +190,26 @@ var oils = [
   },
   {
     "name": "吉林",
-    "value": 8.39,
+    "value": 8.15,
     "children": [
       {
         "name": "92h",
-        "value": 7.98,
+        "value": 7.76,
         "path": "吉林/92h"
       },
       {
         "name": "95h",
-        "value": 8.61,
+        "value": 8.37,
         "path": "吉林/95h"
       },
       {
         "name": "98h",
-        "value": 9.38,
+        "value": 9.12,
         "path": "吉林/98h"
       },
       {
         "name": "0h",
-        "value": 7.6,
+        "value": 7.37,
         "path": "吉林/0h"
       }
     ],
@@ -217,26 +217,26 @@ var oils = [
   },
   {
     "name": "黑龙江",
-    "value": 8.48,
+    "value": 8.23,
     "children": [
       {
         "name": "92h",
-        "value": 8.05,
+        "value": 7.82,
         "path": "黑龙江/92h"
       },
       {
         "name": "95h",
-        "value": 8.59,
+        "value": 8.35,
         "path": "黑龙江/95h"
       },
       {
         "name": "98h",
-        "value": 9.74,
+        "value": 9.47,
         "path": "黑龙江/98h"
       },
       {
         "name": "0h",
-        "value": 7.53,
+        "value": 7.3,
         "path": "黑龙江/0h"
       }
     ],
@@ -244,26 +244,26 @@ var oils = [
   },
   {
     "name": "江苏",
-    "value": 8.67,
+    "value": 8.45,
     "children": [
       {
         "name": "92h",
-        "value": 7.99,
+        "value": 7.77,
         "path": "江苏/92h"
       },
       {
         "name": "95h",
-        "value": 8.49,
+        "value": 8.26,
         "path": "江苏/95h"
       },
       {
         "name": "98h",
-        "value": 10.56,
+        "value": 10.33,
         "path": "江苏/98h"
       },
       {
         "name": "0h",
-        "value": 7.65,
+        "value": 7.42,
         "path": "江苏/0h"
       }
     ],
@@ -271,26 +271,26 @@ var oils = [
   },
   {
     "name": "浙江",
-    "value": 8.54,
+    "value": 8.31,
     "children": [
       {
         "name": "92h",
-        "value": 7.99,
+        "value": 7.77,
         "path": "浙江/92h"
       },
       {
         "name": "95h",
-        "value": 8.49,
+        "value": 8.26,
         "path": "浙江/95h"
       },
       {
         "name": "98h",
-        "value": 9.99,
+        "value": 9.76,
         "path": "浙江/98h"
       },
       {
         "name": "0h",
-        "value": 7.67,
+        "value": 7.44,
         "path": "浙江/0h"
       }
     ],
@@ -298,26 +298,26 @@ var oils = [
   },
   {
     "name": "安徽",
-    "value": 8.56,
+    "value": 8.33,
     "children": [
       {
         "name": "92h",
-        "value": 7.97,
+        "value": 7.75,
         "path": "安徽/92h"
       },
       {
         "name": "95h",
-        "value": 8.52,
+        "value": 8.29,
         "path": "安徽/95h"
       },
       {
         "name": "98h",
-        "value": 10.02,
+        "value": 9.79,
         "path": "安徽/98h"
       },
       {
         "name": "0h",
-        "value": 7.73,
+        "value": 7.49,
         "path": "安徽/0h"
       }
     ],
@@ -325,26 +325,26 @@ var oils = [
   },
   {
     "name": "福建",
-    "value": 8.55,
+    "value": 8.32,
     "children": [
       {
         "name": "92h",
-        "value": 7.98,
+        "value": 7.76,
         "path": "福建/92h"
       },
       {
         "name": "95h",
-        "value": 8.52,
+        "value": 8.29,
         "path": "福建/95h"
       },
       {
         "name": "98h",
-        "value": 10.02,
+        "value": 9.79,
         "path": "福建/98h"
       },
       {
         "name": "0h",
-        "value": 7.68,
+        "value": 7.45,
         "path": "福建/0h"
       }
     ],
@@ -352,26 +352,26 @@ var oils = [
   },
   {
     "name": "江西",
-    "value": 8.59,
+    "value": 8.36,
     "children": [
       {
         "name": "92h",
-        "value": 7.98,
+        "value": 7.76,
         "path": "江西/92h"
       },
       {
         "name": "95h",
-        "value": 8.56,
+        "value": 8.33,
         "path": "江西/95h"
       },
       {
         "name": "98h",
-        "value": 10.06,
+        "value": 9.83,
         "path": "江西/98h"
       },
       {
         "name": "0h",
-        "value": 7.74,
+        "value": 7.5,
         "path": "江西/0h"
       }
     ],
@@ -379,26 +379,26 @@ var oils = [
   },
   {
     "name": "山东",
-    "value": 8.43,
+    "value": 8.19,
     "children": [
       {
         "name": "92h",
-        "value": 7.98,
+        "value": 7.76,
         "path": "山东/92h"
       },
       {
         "name": "95h",
-        "value": 8.56,
+        "value": 8.32,
         "path": "山东/95h"
       },
       {
         "name": "98h",
-        "value": 9.56,
+        "value": 9.32,
         "path": "山东/98h"
       },
       {
         "name": "0h",
-        "value": 7.6,
+        "value": 7.37,
         "path": "山东/0h"
       }
     ],
@@ -406,26 +406,26 @@ var oils = [
   },
   {
     "name": "河南",
-    "value": 8.37,
+    "value": 8.14,
     "children": [
       {
         "name": "92h",
-        "value": 8.02,
+        "value": 7.8,
         "path": "河南/92h"
       },
       {
         "name": "95h",
-        "value": 8.57,
+        "value": 8.33,
         "path": "河南/95h"
       },
       {
         "name": "98h",
-        "value": 9.22,
+        "value": 8.99,
         "path": "河南/98h"
       },
       {
         "name": "0h",
-        "value": 7.67,
+        "value": 7.44,
         "path": "河南/0h"
       }
     ],
@@ -433,26 +433,26 @@ var oils = [
   },
   {
     "name": "湖北",
-    "value": 8.67,
+    "value": 8.45,
     "children": [
       {
         "name": "92h",
-        "value": 8.03,
+        "value": 7.81,
         "path": "湖北/92h"
       },
       {
         "name": "95h",
-        "value": 8.59,
+        "value": 8.36,
         "path": "湖北/95h"
       },
       {
         "name": "98h",
-        "value": 10.39,
+        "value": 10.16,
         "path": "湖北/98h"
       },
       {
         "name": "0h",
-        "value": 7.68,
+        "value": 7.45,
         "path": "湖北/0h"
       }
     ],
@@ -460,26 +460,26 @@ var oils = [
   },
   {
     "name": "湖南",
-    "value": 8.46,
+    "value": 8.23,
     "children": [
       {
         "name": "92h",
-        "value": 7.96,
+        "value": 7.75,
         "path": "湖南/92h"
       },
       {
         "name": "95h",
-        "value": 8.47,
+        "value": 8.23,
         "path": "湖南/95h"
       },
       {
         "name": "98h",
-        "value": 9.67,
+        "value": 9.43,
         "path": "湖南/98h"
       },
       {
         "name": "0h",
-        "value": 7.76,
+        "value": 7.52,
         "path": "湖南/0h"
       }
     ],
@@ -487,26 +487,26 @@ var oils = [
   },
   {
     "name": "广东",
-    "value": 8.79,
+    "value": 8.55,
     "children": [
       {
         "name": "92h",
-        "value": 8.04,
+        "value": 7.82,
         "path": "广东/92h"
       },
       {
         "name": "95h",
-        "value": 8.71,
+        "value": 8.47,
         "path": "广东/95h"
       },
       {
         "name": "98h",
-        "value": 10.71,
+        "value": 10.47,
         "path": "广东/98h"
       },
       {
         "name": "0h",
-        "value": 7.69,
+        "value": 7.46,
         "path": "广东/0h"
       }
     ],
@@ -514,26 +514,26 @@ var oils = [
   },
   {
     "name": "海南",
-    "value": 9.32,
+    "value": 9.09,
     "children": [
       {
         "name": "92h",
-        "value": 9.13,
+        "value": 8.91,
         "path": "海南/92h"
       },
       {
         "name": "95h",
-        "value": 9.7,
+        "value": 9.46,
         "path": "海南/95h"
       },
       {
         "name": "98h",
-        "value": 10.7,
+        "value": 10.46,
         "path": "海南/98h"
       },
       {
         "name": "0h",
-        "value": 7.77,
+        "value": 7.54,
         "path": "海南/0h"
       }
     ],
@@ -541,26 +541,26 @@ var oils = [
   },
   {
     "name": "四川",
-    "value": 8.6,
+    "value": 8.36,
     "children": [
       {
         "name": "92h",
-        "value": 8.11,
+        "value": 7.89,
         "path": "四川/92h"
       },
       {
         "name": "95h",
-        "value": 8.67,
+        "value": 8.43,
         "path": "四川/95h"
       },
       {
         "name": "98h",
-        "value": 9.89,
+        "value": 9.63,
         "path": "四川/98h"
       },
       {
         "name": "0h",
-        "value": 7.73,
+        "value": 7.5,
         "path": "四川/0h"
       }
     ],
@@ -568,26 +568,26 @@ var oils = [
   },
   {
     "name": "贵州",
-    "value": 8.54,
+    "value": 8.31,
     "children": [
       {
         "name": "92h",
-        "value": 8.15,
+        "value": 7.93,
         "path": "贵州/92h"
       },
       {
         "name": "95h",
-        "value": 8.61,
+        "value": 8.37,
         "path": "贵州/95h"
       },
       {
         "name": "98h",
-        "value": 9.61,
+        "value": 9.37,
         "path": "贵州/98h"
       },
       {
         "name": "0h",
-        "value": 7.79,
+        "value": 7.56,
         "path": "贵州/0h"
       }
     ],
@@ -595,26 +595,26 @@ var oils = [
   },
   {
     "name": "云南",
-    "value": 8.53,
+    "value": 8.3,
     "children": [
       {
         "name": "92h",
-        "value": 8.16,
+        "value": 7.94,
         "path": "云南/92h"
       },
       {
         "name": "95h",
-        "value": 8.76,
+        "value": 8.52,
         "path": "云南/95h"
       },
       {
         "name": "98h",
-        "value": 9.44,
+        "value": 9.2,
         "path": "云南/98h"
       },
       {
         "name": "0h",
-        "value": 7.76,
+        "value": 7.53,
         "path": "云南/0h"
       }
     ],
@@ -622,26 +622,26 @@ var oils = [
   },
   {
     "name": "陕西",
-    "value": 8.34,
+    "value": 8.11,
     "children": [
       {
         "name": "92h",
-        "value": 7.9,
+        "value": 7.68,
         "path": "陕西/92h"
       },
       {
         "name": "95h",
-        "value": 8.35,
+        "value": 8.11,
         "path": "陕西/95h"
       },
       {
         "name": "98h",
-        "value": 9.54,
+        "value": 9.28,
         "path": "陕西/98h"
       },
       {
         "name": "0h",
-        "value": 7.58,
+        "value": 7.35,
         "path": "陕西/0h"
       }
     ],
@@ -649,26 +649,26 @@ var oils = [
   },
   {
     "name": "甘肃",
-    "value": 8.32,
+    "value": 8.09,
     "children": [
       {
         "name": "92h",
-        "value": 8.02,
+        "value": 7.79,
         "path": "甘肃/92h"
       },
       {
         "name": "95h",
-        "value": 8.56,
+        "value": 8.32,
         "path": "甘肃/95h"
       },
       {
         "name": "98h",
-        "value": 9.13,
+        "value": 8.89,
         "path": "甘肃/98h"
       },
       {
         "name": "0h",
-        "value": 7.59,
+        "value": 7.36,
         "path": "甘肃/0h"
       }
     ],
@@ -676,26 +676,26 @@ var oils = [
   },
   {
     "name": "内蒙古",
-    "value": 8.35,
+    "value": 8.11,
     "children": [
       {
         "name": "92h",
-        "value": 8.02,
+        "value": 7.8,
         "path": "内蒙古/92h"
       },
       {
         "name": "95h",
-        "value": 8.52,
+        "value": 8.28,
         "path": "内蒙古/95h"
       },
       {
         "name": "98h",
-        "value": 9.31,
+        "value": 9.05,
         "path": "内蒙古/98h"
       },
       {
         "name": "0h",
-        "value": 7.54,
+        "value": 7.31,
         "path": "内蒙古/0h"
       }
     ],
@@ -703,26 +703,26 @@ var oils = [
   },
   {
     "name": "宁夏",
-    "value": 8.34,
+    "value": 8.11,
     "children": [
       {
         "name": "92h",
-        "value": 7.91,
+        "value": 7.7,
         "path": "宁夏/92h"
       },
       {
         "name": "95h",
-        "value": 8.36,
+        "value": 8.13,
         "path": "宁夏/95h"
       },
       {
         "name": "98h",
-        "value": 9.54,
+        "value": 9.28,
         "path": "宁夏/98h"
       },
       {
         "name": "0h",
-        "value": 7.57,
+        "value": 7.34,
         "path": "宁夏/0h"
       }
     ],
@@ -730,26 +730,26 @@ var oils = [
   },
   {
     "name": "新疆",
-    "value": 8.28,
+    "value": 8.06,
     "children": [
       {
         "name": "92h",
-        "value": 7.82,
+        "value": 7.62,
         "path": "新疆/92h"
       },
       {
         "name": "95h",
-        "value": 8.36,
+        "value": 8.15,
         "path": "新疆/95h"
       },
       {
         "name": "98h",
-        "value": 9.49,
+        "value": 9.22,
         "path": "新疆/98h"
       },
       {
         "name": "0h",
-        "value": 7.46,
+        "value": 7.24,
         "path": "新疆/0h"
       }
     ],
@@ -757,26 +757,26 @@ var oils = [
   },
   {
     "name": "广西",
-    "value": 8.63,
+    "value": 8.4,
     "children": [
       {
         "name": "92h",
-        "value": 8.07,
+        "value": 7.85,
         "path": "广西/92h"
       },
       {
         "name": "95h",
-        "value": 8.72,
+        "value": 8.49,
         "path": "广西/95h"
       },
       {
         "name": "98h",
-        "value": 10,
+        "value": 9.77,
         "path": "广西/98h"
       },
       {
         "name": "0h",
-        "value": 7.74,
+        "value": 7.51,
         "path": "广西/0h"
       }
     ],
@@ -784,26 +784,26 @@ var oils = [
   },
   {
     "name": "西藏",
-    "value": 9.25,
+    "value": 9.02,
     "children": [
       {
         "name": "92h",
-        "value": 8.89,
+        "value": 8.67,
         "path": "西藏/92h"
       },
       {
         "name": "95h",
-        "value": 9.4,
+        "value": 9.17,
         "path": "西藏/95h"
       },
       {
         "name": "98h",
-        "value": 10.48,
+        "value": 10.25,
         "path": "西藏/98h"
       },
       {
         "name": "0h",
-        "value": 8.22,
+        "value": 8,
         "path": "西藏/0h"
       }
     ],
@@ -811,26 +811,26 @@ var oils = [
   },
   {
     "name": "青海",
-    "value": 8.36,
+    "value": 8.12,
     "children": [
       {
         "name": "92h",
-        "value": 7.97,
+        "value": 7.75,
         "path": "青海/92h"
       },
       {
         "name": "95h",
-        "value": 8.55,
+        "value": 8.31,
         "path": "青海/95h"
       },
       {
         "name": "98h",
-        "value": 9.31,
+        "value": 9.05,
         "path": "青海/98h"
       },
       {
         "name": "0h",
-        "value": 7.61,
+        "value": 7.38,
         "path": "青海/0h"
       }
     ],
