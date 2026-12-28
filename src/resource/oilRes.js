@@ -784,7 +784,7 @@ var oils = [
   },
   {
     "name": "西藏",
-    "value": 9.02,
+    "value": 9,
     "children": [
       {
         "name": "92h",
@@ -798,7 +798,7 @@ var oils = [
       },
       {
         "name": "98h",
-        "value": 10.25,
+        "value": 10.16,
         "path": "西藏/98h"
       },
       {
